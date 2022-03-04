@@ -5,9 +5,11 @@ https://konbert.com/app/convert/982ce548-395e-44c4-9c30-9e0c4ee491d0?to=sql
 # Edit create table
 
 Change datatype of taxId
+and add id column
 
 ```SQL
 CREATE TABLE IF NOT EXISTS "customer" (
+"id" SERIAL PRIMARY KEY,
 "givenName" TEXT NULL,
 "familyName" TEXT NULL,
 "birthName" TEXT NULL,
