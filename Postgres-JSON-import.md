@@ -33,6 +33,7 @@ CREATE TABLE IF NOT EXISTS "customer" (
 "creditCard.type" TEXT NULL,
 "creditCard.cvc" INT NULL
 );
+```
 
 # Edit insert statement
 
