@@ -1,5 +1,3 @@
-# Connecting to VM
-
 Windows:
 1. navigate to `C:\users\%username%\.ssh`
 2. create the .ssh folder if it doesn't already exist
