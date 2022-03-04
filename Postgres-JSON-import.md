@@ -1,5 +1,7 @@
 # Convert
 
+Convert Json file to postgres statements
+
 https://konbert.com/app/convert/982ce548-395e-44c4-9c30-9e0c4ee491d0?to=sql
 
 # Edit create table
