@@ -41,6 +41,8 @@ CREATE TABLE IF NOT EXISTS "customer" (
 
 # Edit insert statement
 
+added column names:
+
 ```SQL
 INSERT INTO customer ("givenName" ,
 "familyName" ,
