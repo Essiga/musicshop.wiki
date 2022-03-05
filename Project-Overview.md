@@ -1,3 +1,4 @@
 # Project Structure
-![musicshopConcept drawio](https://user-images.githubusercontent.com/93211011/156886366-5b4d2417-6c32-4a35-a734-95d405410eb0.svg)
+
+![Screenshot 2022-03-05 145517](https://user-images.githubusercontent.com/93211011/156886420-c2e9aceb-8cb0-4ec8-9718-849d3627ee5a.jpg)
 
