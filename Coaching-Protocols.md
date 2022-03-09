@@ -2,7 +2,7 @@
 
 Scrummaster für Sprint 1 ist Fabian Dreher.\
 Plan für erstes Coaching: Alle Dinge klären die für den 1. Sprint erforderlich sind.\
-Domain model sollte im Idealfall vor dem 1. Sprint abgeschlossen werden und danach nichtmehr verändert werden.\
+Domain model sollte im Idealfall vor dem 1. Sprint abgeschlossen werden und danach nichtmehr verändert werden.
 
 ### Feedback zu bisherigen Arbeit
 - Ci-Pipeline aufgesetzt\
