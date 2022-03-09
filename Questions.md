@@ -5,4 +5,6 @@ Design inwiefern wichtig/benotet?\
 Genaue Aufgaben der unterschiedlichen Rollen?\
 Vorschlag für LDAP Server unter Linux?\
 OpenAPI?\
-Ilias Wiki create new page?
+Ilias Wiki create new page?\
+Wie auf application server deployen?\
+RMI für customer database auf customer db server?
