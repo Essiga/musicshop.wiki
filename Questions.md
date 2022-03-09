@@ -1,3 +1,8 @@
+### Offene Fragen
+Welche Funktionen werden für die Rechnung benötigt? PDF,Email?\
+Lagerbestand implementieren?\
+
+### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
 Empfehlung JDBC ist einfacher, Remote Interface für die Kundendatenbank erstellen
 
