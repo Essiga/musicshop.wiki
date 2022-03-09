@@ -3,7 +3,7 @@ Empfehlung JDBC ist einfacher, Remote Interface für die Kundendatenbank erstell
 
 **Wie wird auf Server deployed bzw. wie kann lokal getestet werden?**\
 Nicht viele Docker Kentnisse, direkt auf VM aufsetzen. Es wird ausführbahre jar benötigt die dann automatisch gestartet wird.\
-Optional Pipeline für Client einrichten welcher heruntergeladen werden kann.\ 
+Optional Pipeline für Client einrichten welcher heruntergeladen werden kann.\
 Da Interface und DTP bei Client und Server benötigt wird, bietet sich an eine shared pipeline an.
 
 **Kann Swing anstatt JavaFX verwendet werden?**\
