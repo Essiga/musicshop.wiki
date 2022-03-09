@@ -1,30 +1,22 @@
-Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?\
-JDBC - einfacher\
-Wie wird auf Server deployed bzw. wie kann lokal getestet werden?\
-kein container direkt auf vm
-über pipeline auch deployen - ausführbares jar muss gebaut und gestartet werden automatisch über pipeline
-testing lokal
+**Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
+Empfehlung JDBC ist einfacher, Remote Interface für die Kundendatenbank erstellen
 
-Kann Swing anstatt JavaFX verwendet werden?\
-beides ok
+**Wie wird auf Server deployed bzw. wie kann lokal getestet werden?**\
+Nicht viele Docker Kentnisse, direkt auf VM aufsetzen. Es wird ausführbahre jar benötigt die dann automatisch gestartet wird.\
+Optional Pipeline für Client einrichten welcher heruntergeladen werden kann.\ 
+Da Interface und DTP bei Client und Server benötigt wird, bietet sich an eine shared pipeline an.
 
-Design inwiefern wichtig/benotet?\
-usability ja aber aussehen nein
+**Kann Swing anstatt JavaFX verwendet werden?**\
+Swing darf verwendet werden, Oberfläche soll java basiert sein, alternative sei .jsp, auch awt kann verwendet werden. Keine direkte Vorgaben.
 
-Genaue Aufgaben der unterschiedlichen Rollen?\
-operator darf auch feed erstellen
-rollen sind statisch keine änderung durch frontend
+**Design inwiefern wichtig/benotet?**\
+Wie es aussieht ist egal, es sollte benutzbar sein. Usability > Ausehen
 
+**Genaue Aufgaben der unterschiedlichen Rollen?**\
+Operator kann neue messages erstellen, ansonsten gleich. Rollen nur in Datenbank hinterlegt, keine administrative Benutzeroberfläche
 
-Vorschlag für LDAP Server unter Linux?\
-apache
+**Vorschlag für LDAP Server unter Linux?**\
+Apache, wird jedoch erst in 2. Sprint benötigt
 
-OpenAPI?\
-ja
-
-Ilias Wiki create new page?\
-
-
-Wie auf application server deployen?\
-RMI für customer database auf customer db server?
-ja
+**OpenAPI verwenden?**\
+Ja, REST Schnittstellen Design/Aufbau wird noch im Detail im Unterricht besprochen
