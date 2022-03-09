@@ -1,6 +1,6 @@
 ### Offene Fragen
 Welche Funktionen werden für die Rechnung benötigt? PDF,Email?\
-Lagerbestand implementieren?\
+Lagerbestand implementieren?
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
