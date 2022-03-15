@@ -5,6 +5,9 @@ _(start long-running-process in session)_
 
 ***
 
+**Access Running Session:** \
+`tmux attach-session -t <session-name>`
+
 **Leave Session: (without closing it)**
 1. `ctrl + b`
 2. `d`
@@ -18,6 +21,3 @@ _(start long-running-process in session)_
 
 **List All Running Sessions:** \
 `tmux list-sessions`
-
-**Access Running Session:** \
-`tmux attach-session -t <session-name>`
