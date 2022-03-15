@@ -12,6 +12,7 @@ _(start long-running-process in session)_
 **Close Session:**
 1. `ctrl + b`
 2. `x`
+3. `y`
 
 ***
 
