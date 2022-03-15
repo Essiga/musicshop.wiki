@@ -6,11 +6,11 @@ _(start long-running-process in session)_
 ***
 
 **Leave Session: (without closing it)**
-1. `ctrl + d`
+1. `ctrl + b`
 2. `d`
 
 **Close Session:**
-1. `ctrl + d`
+1. `ctrl + b`
 2. `x`
 
 ***
