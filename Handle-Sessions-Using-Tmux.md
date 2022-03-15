@@ -1,7 +1,7 @@
 **Create New Session:** \
 `tmux`
 
-_(start long-running-process in session)_
+_(start long-running-process in session -> after running tmux you are already in the new session)_
 
 ***
 
