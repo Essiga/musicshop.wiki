@@ -15,7 +15,7 @@ _(start long-running-process in session -> after running `tmux` you are already 
 **Access Running Session:** \
 `tmux attach-session -t <session-name>`
 
-**Close Session:**
+**Close Session (in Session):**
 1. `ctrl + b`
 2. `x`
 3. `y`
