@@ -63,12 +63,18 @@ Mit Umsetzung von RMI Schnittstelle von Kundendatenbank kann schon begonnen werd
 
 ## Coaching 16.03.2022
 
-Product Canvas:
-- weitere Personas definieren (z.B. für Operator, Web-Service etc.), die ebenfalls Interesse am System haben
+Scrummaster für Sprint 1 ist Fabian Dreher.\
+Plan für zweites Coaching: User stories besprechen, priorisieren, ggf. task erstellen in coaching, Alle offenen Fragen klären welche für sprint 1 benötigt werden.\
+Ins ilias Wiki kann ein Link zu unserem Github wiki einfügen.
 
-Domain Model:
-- Messages müssen nicht modelliert werden; ein Tag mit einem Themennamen reicht
-- Lager (-bestand) modellieren; siehe Punkte weiter unten
+### Feedback zu bisherigen Arbeit
+- Product Canvas\
+Weitere Personas definieren (z.B. für Operator, Web-Service etc.), die ebenfalls Interesse am System haben
+
+- Domain Model\
+Messages müssen nicht modelliert werden; ein Tag mit einem Themennamen reicht.\
+Lager (-bestand) modellieren; siehe Punkte weiter unten.\
+Preis von MusicMedium muss ins LineItem kopiert werden.\
 
 User Stories (für 1. Sprint):
 - "Database access"
@@ -78,15 +84,18 @@ User Stories (für 1. Sprint):
 	+ anzeigen, ob Artikel auf Lager sind (*)
 	+ einfacher wäre, wenn man in den Ergebnissen die Artikel einzeln pro Medium anzeigt
 - "Product overview":
-	+ Download im Laden muss nicht berücksichtigt werden (somit reicht es für das Erste auch, wenn nur das Album am Anfang gekauft werden kann
+	+ Download im Laden muss nicht berücksichtigt werden (somit reicht es für das Erste auch, wenn nur das Album am Anfang gekauft werden kann)
+        + Überlegen ob Medium direkt in Suchliste angezeigt werden soll, jedoch uns überlassen
 - "Add music to cart":
 	+ als einzelne Story anlegen (keine Sub-Story)
 - "Display and edit cart":
 	+ alles OK
 
 (*) Lager:
-- wenn etwas ausverkauft ist, soll statt dem "Add to cart"-Button ein "Order"-Button angezeigt werden
+- Wenn etwas ausverkauft ist, soll statt dem "Add to cart"-Button ein "Order"-Button angezeigt werden
+- Bestellung wird nicht reserviert oder sonstiges, first come first serve
 - der Operator bekommt eine Nachricht, in der beschrieben steht, welche und wieviele Artikel bestellt werden sollen (Operator führ Nachbestellungen durch)
+- Lagerbestand wird direkt über die Datenbank erhöht
 
 User Stories (für 2. Sprint):
 - "Generate invoice from shopping cart":
@@ -107,8 +116,3 @@ Sonstiges:
 
 CustomerDTO:
 - nur relevante Attribute hinzufügen (bzw. ergänzen)
-
-## Coaching 16.03.2022
-Scrummaster für Sprint 1 ist Fabian Dreher.\
-Plan für zweites Coaching: User stories besprechen, priorisieren, ggf. task erstellen in coaching, Alle offenen Fragen klären welche für sprint 1 benötigt werden.\
-Ins ilias Wiki kann ein Link zu unserem Github wiki einfügen.
