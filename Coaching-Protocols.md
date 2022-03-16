@@ -107,3 +107,8 @@ Sonstiges:
 
 CustomerDTO:
 - nur relevante Attribute hinzufügen (bzw. ergänzen)
+
+## Coaching 16.03.2022
+Scrummaster für Sprint 1 ist Fabian Dreher.\
+Plan für zweites Coaching: User stories besprechen, priorisieren, ggf. task erstellen in coaching, Alle offenen Fragen klären welche für sprint 1 benötigt werden.\
+Ins ilias Wiki kann ein Link zu unserem Github wiki einfügen.
