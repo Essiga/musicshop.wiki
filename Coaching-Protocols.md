@@ -109,14 +109,21 @@ User Stories (für 2. Sprint):
 Zahlungsmethode: Bar und Kreditkarte (optional auch auf Rechnung), wobei Kreditkarten-Information nur für Onlinekauf angegeben werden muss (bei Kauf vor Ort nicht relevant)\
 Rechnung muss nicht als PDF ausgegeben werden; aber der Kunde muss eine Rechnungsnummer erhalten, um Artikel ggf. zurückgeben zu können
 
-
 RMI:
 - Customer search:
 Ergänzen, dass auch Nachname und E-Mail gesucht werden kann, Teilstrings und case-insensitive
 
-Sonstiges:
-- Link vom Board (DevOps) an Feilhauer und Stadelwieser weiterleiten
-- Definition of Done
-
 CustomerDTO:
 - nur relevante Attribute hinzufügen (bzw. ergänzen)
+
+### Fragen
+**Welche Funktionen werden für die Rechnung benötigt? PDF,Email?**\
+Die Rechnung muss nur erstellt werden in Sprint 1/2, diese muss nicht als PDF/Email exportiert werden können. Später einfach einen Menüpunkt in welchem alle Rechnungen nach Rechnungsnummer durchsucht werden können.
+
+**Lagerbestand implementieren?**\
+Produkte mit relevanten Mediums (CD,Vinyl) haben einen Lagerbestand. Falls dieser 0 dann sollte von Verkäufern eine Bestellung eingeleitet werden können. Hierbei wird später eine Message an Operator geschickt. Lagerbestand wird direkt über Datenbank 
+
+### Ziel bis nächstes Coaching
+Link vom Board (DevOps) an Feilhauer und Stadelwieser weiterleiten\
+Definition of Done und Definition of Ready erstellen\
+Mit implementation der Userstories beginnen
