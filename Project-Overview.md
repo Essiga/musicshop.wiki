@@ -5,7 +5,7 @@
 ![image](https://user-images.githubusercontent.com/50778781/158615592-a49ca8e5-caa6-4a4a-bf4d-f163d719b661.png)
 
 # Domain Model v2
-![image](https://user-images.githubusercontent.com/50778781/158621805-72e3774d-3a5d-4a97-a60f-a057ec6468a2.png)
+![image](https://user-images.githubusercontent.com/50778781/158623282-5122f187-93b9-4bf3-9c73-5523c3440887.png)
 
 
 # Project Canvas
