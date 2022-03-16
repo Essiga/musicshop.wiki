@@ -78,18 +78,22 @@ Preis von MusicMedium muss ins LineItem kopiert werden.\
 
 User Stories (für 1. Sprint):
 - "Database access"
-	+ in "Music search" hinzufügen; es ist keine sinnvolle, eigenstehende User Story
-- "Music search":
-	+ zu Beginn nur Alben anzeigen (einfachere Variante; später möglicherweise per Filter nach Songs suchen)
-	+ anzeigen, ob Artikel auf Lager sind (*)
-	+ einfacher wäre, wenn man in den Ergebnissen die Artikel einzeln pro Medium anzeigt
-- "Product overview":
-	+ Download im Laden muss nicht berücksichtigt werden (somit reicht es für das Erste auch, wenn nur das Album am Anfang gekauft werden kann)
-        + Überlegen ob Medium direkt in Suchliste angezeigt werden soll, jedoch uns überlassen
-- "Add music to cart":
-	+ als einzelne Story anlegen (keine Sub-Story)
-- "Display and edit cart":
-	+ alles OK
+In "Music search" hinzufügen; es ist keine sinnvolle, eigenstehende User Story
+
+- "Music search"
+Zu Beginn nur Alben anzeigen (einfachere Variante; später möglicherweise per Filter nach Songs suchen)\
+Anzeigen, ob Artikel auf Lager sind (*)\
+Einfacher wäre, wenn man in den Ergebnissen die Artikel einzeln pro Medium anzeigt
+
+- "Product overview"
+Download im Laden muss nicht berücksichtigt werden (somit reicht es für das Erste auch, wenn nur das Album am Anfang gekauft werden kann)\
+Überlegen ob Medium direkt in Suchliste angezeigt werden soll, jedoch uns überlassen
+
+- "Add music to cart"
+Als einzelne Story anlegen (keine Sub-Story)
+
+- "Display and edit cart"
+Alles OK
 
 (*) Lager:
 - Wenn etwas ausverkauft ist, soll statt dem "Add to cart"-Button ein "Order"-Button angezeigt werden
@@ -98,17 +102,17 @@ User Stories (für 1. Sprint):
 - Lagerbestand wird direkt über die Datenbank erhöht
 
 User Stories (für 2. Sprint):
-- "Generate invoice from shopping cart":
-	+ im ersten Schritt nur anonyme Kundenbestellungen
-	+ im zweiten Schritt bestehende Kunden
-	+ im dritten Schritt neue Kunden aufnehmen/anlegen (optional)
-	+ Zahlungsmethode: Bar und Kreditkarte (optional auch auf Rechnung), wobei Kreditkarten-Information nur für Onlinekauf angegeben werden muss (bei Kauf vor Ort nicht relevant)
-	+ Rechnung muss nicht als PDF ausgegeben werden; aber der Kunde muss eine Rechnungsnummer erhalten, um Artikel ggf. zurückgeben zu können
+- "Generate invoice from shopping cart"
+1. Schritt nur anonyme Kundenbestellungen\
+2. Schritt bestehende Kunden\
+3. Schritt neue Kunden aufnehmen/anlegen (optional)\
+Zahlungsmethode: Bar und Kreditkarte (optional auch auf Rechnung), wobei Kreditkarten-Information nur für Onlinekauf angegeben werden muss (bei Kauf vor Ort nicht relevant)\
+Rechnung muss nicht als PDF ausgegeben werden; aber der Kunde muss eine Rechnungsnummer erhalten, um Artikel ggf. zurückgeben zu können
 
 
 RMI:
 - Customer search:
-	+ ergänzen, dass auch Nachname und E-Mail gesucht werden kann, Teilstrings und case-insensitive
+Ergänzen, dass auch Nachname und E-Mail gesucht werden kann, Teilstrings und case-insensitive
 
 Sonstiges:
 - Link vom Board (DevOps) an Feilhauer und Stadelwieser weiterleiten
