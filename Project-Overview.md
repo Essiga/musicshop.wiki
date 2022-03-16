@@ -1,8 +1,11 @@
 # Project Structure
 ![Screenshot 2022-03-09 102124](https://user-images.githubusercontent.com/93211011/157412034-8612d471-5480-46b6-8795-6e4c28765309.png)
 
-# Domain Model
+# Domain Model v1
 ![image](https://user-images.githubusercontent.com/50778781/158615592-a49ca8e5-caa6-4a4a-bf4d-f163d719b661.png)
+
+# Domain Model v2
+![image](https://user-images.githubusercontent.com/50778781/158621805-72e3774d-3a5d-4a97-a60f-a057ec6468a2.png)
 
 
 # Project Canvas
