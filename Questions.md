@@ -3,7 +3,8 @@
 **Wann wird der Stock aktualisiert?**\
 **Ist es, vor dem Kauf, notwendig zu überprüfen ob die ausgewählte Anzahl noch im Lager ist?**\
 **Shopping cart server oder client?**\
-**Album and Song in unterschiedlichen Aggregates?**
+**Album and Song in unterschiedlichen Aggregates?**\
+**RMI Service testen?**
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
