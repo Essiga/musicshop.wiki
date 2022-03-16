@@ -1,4 +1,5 @@
 ### Offene Fragen
+**Soll bei der "Add to cart" UI berücksichtigt werden, dass die quantity höher sein darf als wie der lagerbestand?**
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
