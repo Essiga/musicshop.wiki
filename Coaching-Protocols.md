@@ -59,3 +59,51 @@ Ja, REST Schnittstellen Design/Aufbau wird noch im Detail im Unterricht besproch
 ### Ziel bis nächstes Coaching
 UserStories die noch benötigt werden erstellen\
 Mit Umsetzung von RMI Schnittstelle von Kundendatenbank kann schon begonnen werden
+
+
+## Coaching 16.03.2022
+
+Product Canvas:
+- weitere Personas definieren (z.B. für Operator, Web-Service etc.), die ebenfalls Interesse am System haben
+
+Domain Model:
+- Messages müssen nicht modelliert werden; ein Tag mit einem Themennamen reicht
+- Lager (-bestand) modellieren; siehe Punkte weiter unten
+
+User Stories (für 1. Sprint):
+- "Database access"
+	+ in "Music search" hinzufügen; es ist keine sinnvolle, eigenstehende User Story
+- "Music search":
+	+ zu Beginn nur Alben anzeigen (einfachere Variante; später möglicherweise per Filter nach Songs suchen)
+	+ anzeigen, ob Artikel auf Lager sind (*)
+	+ einfacher wäre, wenn man in den Ergebnissen die Artikel einzeln pro Medium anzeigt
+- "Product overview":
+	+ Download im Laden muss nicht berücksichtigt werden (somit reicht es für das Erste auch, wenn nur das Album am Anfang gekauft werden kann
+- "Add music to cart":
+	+ als einzelne Story anlegen (keine Sub-Story)
+- "Display and edit cart":
+	+ alles OK
+
+(*) Lager:
+- wenn etwas ausverkauft ist, soll statt dem "Add to cart"-Button ein "Order"-Button angezeigt werden
+- der Operator bekommt eine Nachricht, in der beschrieben steht, welche und wieviele Artikel bestellt werden sollen (Operator führ Nachbestellungen durch)
+
+User Stories (für 2. Sprint):
+- "Generate invoice from shopping cart":
+	+ im ersten Schritt nur anonyme Kundenbestellungen
+	+ im zweiten Schritt bestehende Kunden
+	+ im dritten Schritt neue Kunden aufnehmen/anlegen (optional)
+	+ Zahlungsmethode: Bar und Kreditkarte (optional auch auf Rechnung), wobei Kreditkarten-Information nur für Onlinekauf angegeben werden muss (bei Kauf vor Ort nicht relevant)
+	+ Rechnung muss nicht als PDF ausgegeben werden; aber der Kunde muss eine Rechnungsnummer erhalten, um Artikel ggf. zurückgeben zu können
+
+
+RMI:
+- Customer search:
+	+ ergänzen, dass auch Nachname und E-Mail gesucht werden kann, Teilstrings und case-insensitive
+
+Sonstiges:
+- Link vom Board (DevOps) an Feilhauer und Stadelwieser weiterleiten
+- Definition of Done
+
+CustomerDTO:
+- nur relevante Attribute hinzufügen (bzw. ergänzen)
