@@ -1,7 +1,8 @@
 ### Offene Fragen
 **Soll bei der "Add to cart" UI berücksichtigt werden, dass die quantity höher sein darf als wie der Lagerbestand?**\
 **Wann wird der Stock aktualisiert?**\
-**Ist es, vor dem Kauf, notwendig zu überprüfen ob die ausgewählte Anzahl noch im Lager ist?**
+**Ist es, vor dem Kauf, notwendig zu überprüfen ob die ausgewählte Anzahl noch im Lager ist?**\
+**Shopping cart server oder client?**
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
