@@ -25,7 +25,7 @@ Optional Employee zur Invoice anhängen, damit nachvollziehbar ist welcher Mitar
 Rolle des Employees als eigene Entity anlegen anstatt als Attribut, Rechte dann direkt an Rolle hängen\
 Messaging/Tag teil passt gut - Kann optional auf Kunden erweiter werden
 
-- Project Canvass\
+- Project Canvas\
 Nicht besprochen
 
 - Userstories\
@@ -77,22 +77,22 @@ Lager (-bestand) modellieren; siehe Punkte weiter unten.\
 Preis von MusicMedium muss ins LineItem kopiert werden.\
 
 User Stories (für 1. Sprint):
-- "Database access"
+- Database access\
 In "Music search" hinzufügen; es ist keine sinnvolle, eigenstehende User Story
 
-- "Music search"
+- Music search\
 Zu Beginn nur Alben anzeigen (einfachere Variante; später möglicherweise per Filter nach Songs suchen)\
 Anzeigen, ob Artikel auf Lager sind (*)\
 Einfacher wäre, wenn man in den Ergebnissen die Artikel einzeln pro Medium anzeigt
 
-- "Product overview"
+- Product overview\
 Download im Laden muss nicht berücksichtigt werden (somit reicht es für das Erste auch, wenn nur das Album am Anfang gekauft werden kann)\
 Überlegen ob Medium direkt in Suchliste angezeigt werden soll, jedoch uns überlassen
 
-- "Add music to cart"
+- Add music to cart\
 Als einzelne Story anlegen (keine Sub-Story)
 
-- "Display and edit cart"
+- Display and edit cart\
 Alles OK
 
 (*) Lager:
@@ -102,10 +102,10 @@ Alles OK
 - Lagerbestand wird direkt über die Datenbank erhöht
 
 User Stories (für 2. Sprint):
-- "Generate invoice from shopping cart"
-1. Schritt nur anonyme Kundenbestellungen\
-2. Schritt bestehende Kunden\
-3. Schritt neue Kunden aufnehmen/anlegen (optional)\
+- Generate invoice from shopping cart\
+Erster Schritt nur anonyme Kundenbestellungen\
+Zweiter Schritt bestehende Kunden\
+Dritter Schritt neue Kunden aufnehmen/anlegen (optional)\
 Zahlungsmethode: Bar und Kreditkarte (optional auch auf Rechnung), wobei Kreditkarten-Information nur für Onlinekauf angegeben werden muss (bei Kauf vor Ort nicht relevant)\
 Rechnung muss nicht als PDF ausgegeben werden; aber der Kunde muss eine Rechnungsnummer erhalten, um Artikel ggf. zurückgeben zu können
 
