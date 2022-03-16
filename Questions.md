@@ -1,6 +1,4 @@
 ### Offene Fragen
-Welche Funktionen werden für die Rechnung benötigt? PDF,Email?\
-Lagerbestand implementieren?
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
@@ -18,10 +16,17 @@ Swing darf verwendet werden, Oberfläche soll java basiert sein, alternative sei
 Wie es aussieht ist egal, es sollte benutzbar sein. Usability > Ausehen
 
 **Genaue Aufgaben der unterschiedlichen Rollen?**\
-Operator kann neue messages erstellen, ansonsten gleich. Rollen nur in Datenbank hinterlegt, keine administrative Benutzeroberfläche
+Operator kann neue messages erstellen, ansonsten gleich. Rollen nur in Datenbank hinterlegt, keine administrative Benutzeroberfläche.
 
 **Vorschlag für LDAP Server unter Linux?**\
-Apache, wird jedoch erst in 2. Sprint benötigt
+Apache, wird jedoch erst in 2. Sprint benötigt.
 
 **OpenAPI verwenden?**\
-Ja, REST Schnittstellen Design/Aufbau wird noch im Detail im Unterricht besprochen
+Ja, REST Schnittstellen Design/Aufbau wird noch im Detail im Unterricht besprochen.
+
+**Welche Funktionen werden für die Rechnung benötigt? PDF,Email?**\
+Die Rechnung muss nur erstellt werden in Sprint 1/2, diese muss nicht als PDF/Email exportiert werden können. Später einfach einen Menüpunkt in welchem alle Rechnungen nach Rechnungsnummer durchsucht werden können.
+
+**Lagerbestand implementieren?**\
+Produkte mit relevanten Mediums (CD,Vinyl) haben einen Lagerbestand. Falls dieser 0 dann sollte von Verkäufern eine Bestellung eingeleitet werden können. Hierbei wird später eine Message an Operator geschickt. Lagerbestand wird direkt über Datenbank 
+
