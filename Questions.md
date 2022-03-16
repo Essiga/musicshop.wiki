@@ -1,5 +1,5 @@
 ### Offene Fragen
-**Soll bei der "Add to cart" UI berücksichtigt werden, dass die quantity höher sein darf als wie der Lagerbestand?**\
+**Soll bei der Product-Overview berücksichtigt werden, ob die quantity höher sein darf als wie der Lagerbestand?**\
 **Wann wird der Stock aktualisiert?**\
 **Ist es, vor dem Kauf, notwendig zu überprüfen ob die ausgewählte Anzahl noch im Lager ist?**\
 **Shopping cart, server oder client?**\
