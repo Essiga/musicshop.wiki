@@ -75,7 +75,7 @@ User Stories (für 1. Sprint):
 	+ in "Music search" hinzufügen; es ist keine sinnvolle, eigenstehende User Story
 - "Music search":
 	+ zu Beginn nur Alben anzeigen (einfachere Variante; später möglicherweise per Filter nach Songs suchen)
-	+ anzeigen, ob Artikel auf Lager sind (*)
+	+ anzeigen, ob Artikel auf Lager sind (*****)
 	+ einfacher wäre, wenn man in den Ergebnissen die Artikel einzeln pro Medium anzeigt
 - "Product overview":
 	+ Download im Laden muss nicht berücksichtigt werden (somit reicht es für das Erste auch, wenn nur das Album am Anfang gekauft werden kann
@@ -84,7 +84,7 @@ User Stories (für 1. Sprint):
 - "Display and edit cart":
 	+ alles OK
 
-(*) Lager:
+(*****) Lager:
 - wenn etwas ausverkauft ist, soll statt dem "Add to cart"-Button ein "Order"-Button angezeigt werden
 - der Operator bekommt eine Nachricht, in der beschrieben steht, welche und wieviele Artikel bestellt werden sollen (Operator führ Nachbestellungen durch)
 
