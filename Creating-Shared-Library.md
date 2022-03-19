@@ -11,7 +11,7 @@ Run command
 `jar cf sharedrmi.jar sharedrmi\application\api\CustomerService.class sharedrmi\application\api\AlbumService.class sharedrmi\application\dto\CustomerDTO.class sharedrmi\application\dto\AlbumDTO.class sharedrmi\application\dto\SongDTO.class sharedrmi\application\dto\ArtistDTO.class`
 
 
-### bei Error
+## bei Error
 `jar : the term 'jar' is not recognized as the name of a cmdlet, function, script file, or operable program. check the spelling of the name, or if a path was included, verify that the path is correct and try again. at line:1 char:1 + jar + ~~~ + categoryinfo : objectnotfound: (jar:string) [], commandnotfoundexception + fullyqualifiederrorid : commandnotfoundexception`
 
 ### First
