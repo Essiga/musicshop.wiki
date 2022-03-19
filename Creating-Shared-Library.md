@@ -1,6 +1,11 @@
 Navigate into CustomerDatabaseRMI\src\main\java\application\
-Run command `javac api\CustomerService.java dto\CustomerDTO.java`
+Run command `javac api\CustomerService.java api\AlbumService.java dto\CustomerDTO.java dto\AlbumDTO.java dto\ArtistDTO.java dto\SongDTO.java`
 
 Navigate into CustomerDatabaseRMI\src\main\java\
-Run command `jar cf rmiLib.jar application\api\CustomerService.class application\dto\CustomerDTO.class`
+Run command `jar cf sharedrmi.jar sharedrmi\application\api\CustomerService.class sharedrmi\application\api\AlbumService.class sharedrmi\application\dto\CustomerDTO.class sharedrmi\application\dto\AlbumDTO.class sharedrmi\application\dto\SongDTO.class sharedrmi\application\dto\ArtistDTO.class`
+
+
+
+
+
 
