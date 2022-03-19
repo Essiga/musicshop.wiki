@@ -14,8 +14,12 @@ Run command
 ### bei Error
 `jar : the term 'jar' is not recognized as the name of a cmdlet, function, script file, or operable program. check the spelling of the name, or if a path was included, verify that the path is correct and try again. at line:1 char:1 + jar + ~~~ + categoryinfo : objectnotfound: (jar:string) [], commandnotfoundexception + fullyqualifiederrorid : commandnotfoundexception`
 
-Add Path Variable 
-![image](https://user-images.githubusercontent.com/93211011/159141340-12721d0a-983a-4415-bee5-6e769d4be34d.png)
+### First
+Check if `jar.exe` is existing in `C:\Program Files\Java\jdk-11.0.10\bin`
+
+### Second
+Check/Add Path Variables
+![image](https://user-images.githubusercontent.com/93211011/159141372-d79b5905-342a-4f48-ad47-82dba63c6a0e.png)
 and
 ![image](https://user-images.githubusercontent.com/93211011/159141359-d74e9bd0-f972-487a-a3b2-2c9790d7cb27.png)
 
