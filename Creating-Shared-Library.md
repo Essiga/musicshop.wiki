@@ -1,10 +1,10 @@
-### Step_1:
+## Step_1
 Navigate into CustomerDatabaseRMI\src\main\java\application\
 
 Run command 
 `javac api\CustomerService.java api\AlbumService.java dto\CustomerDTO.java dto\AlbumDTO.java dto\ArtistDTO.java dto\SongDTO.java`
 
-### Step_2:
+## Step_2
 Navigate into CustomerDatabaseRMI\src\main\java\
 
 Run command 
