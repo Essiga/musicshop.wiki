@@ -1,5 +1,5 @@
 ## Step_1
-Navigate into $projectDir\src\main\java\application\
+Navigate into $projectDir\src\main\java\sharedrmi\application
 
 Run command 
 `javac api\CustomerService.java api\ProductService.java dto\CustomerDTO.java dto\AlbumDTO.java dto\ArtistDTO.java dto\SongDTO.java`
