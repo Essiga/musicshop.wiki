@@ -1,5 +1,5 @@
 ## Step_1
-Navigate into CustomerDatabaseRMI\src\main\java\application\
+Navigate into $projectDir\src\main\java\application\
 
 Run command 
 `javac api\CustomerService.java api\ProductService.java dto\CustomerDTO.java dto\AlbumDTO.java dto\ArtistDTO.java dto\SongDTO.java`
