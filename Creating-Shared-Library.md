@@ -16,7 +16,7 @@ Run command
 
 ### First
 Check if `jar.exe` exists in `C:\Program Files\Java\jdk-11.0.10\bin`
-
+C:\Program Files\Java\jdk-11.0.10\bin
 ### Second
 Check/Add Path Variables
 ![image](https://user-images.githubusercontent.com/93211011/159141372-d79b5905-342a-4f48-ad47-82dba63c6a0e.png)
