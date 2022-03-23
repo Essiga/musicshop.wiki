@@ -1,7 +1,4 @@
 ### Offene Fragen
-**Shopping cart, server oder client?**\
-**Album and Song in unterschiedlichen Aggregates?**\
-
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
