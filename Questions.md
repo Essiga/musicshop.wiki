@@ -1,11 +1,7 @@
 ### Offene Fragen
-**Soll bei der Product-Overview berücksichtigt werden, ob die quantity höher sein darf als wie der Lagerbestand?**\
-**Wann wird der Stock aktualisiert?**\
-**Ist es, vor dem Kauf, notwendig zu überprüfen ob die ausgewählte Anzahl noch im Lager ist?**\
 **Shopping cart, server oder client?**\
 **Album and Song in unterschiedlichen Aggregates?**\
-**RMI Service tests?**\
-**Macht es Sinn frontend functionality zu testen?**
+
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
@@ -37,3 +33,17 @@ Die Rechnung muss nur erstellt werden in Sprint 1/2, diese muss nicht als PDF/Em
 **Lagerbestand implementieren?**\
 Produkte mit relevanten Mediums (CD,Vinyl) haben einen Lagerbestand. Falls dieser 0 dann sollte von Verkäufern eine Bestellung eingeleitet werden können. Hierbei wird später eine Message an Operator geschickt. Lagerbestand wird direkt über Datenbank 
 
+**RMI Service tests?**\
+Nein keine automatischen Tests notwendig, einfach lokal testen
+
+**Macht es Sinn frontend functionality zu testen?**\
+Nein.
+
+**Ist es, vor dem Kauf, notwendig zu überprüfen ob die ausgewählte Anzahl noch im Lager ist?**\
+Beim drücken auf den Buy Button muss nochmals überprüft werden ob die im Shopping Cart vorhandenen Produkte noch in der korrekten Stückzahl vorhanden sind. Wenn nicht Fehlermeldung anzeigen.
+
+**Wann wird der Stock aktualisiert?**\
+In dem Moment wenn auf Buy gedrückt wurde.
+
+**Soll bei der Product-Overview berücksichtigt werden, ob die quantity höher sein darf als wie der Lagerbestand?**\
+Ja.
