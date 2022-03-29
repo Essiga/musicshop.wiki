@@ -1,11 +1,11 @@
 ### Offene Fragen
 - Braucht es einen Nachweis für Umtausch? (neue Rechnung) Oder einfach nur stock erhöhen?
-- Müssen Benutzer in der Applikationsdatenbank abgespeichert werden? Oder genügt ldap?\
-- Email Adresse Stadelwieser für DevOps?\
-- Wie wird die aktuell eingeloggte Rolle gespeichert? Reicht es die Frontend Buttons auszublenden?\
-- Login Implementation ok wenn die Funktion im aktuellen Sprint noch nicht weiter benötigt wird?\
-- Invoicesearch damit auch anonyme Invoices für den Umtausch genutzt werden können, oder reicht Umtausch über Customerprofile?\
-- Müssen steuern bei der Rechnung extra aufgelistet werden?\
+- Müssen Benutzer in der Applikationsdatenbank abgespeichert werden? Oder genügt ldap?
+- Email Adresse Stadelwieser für DevOps?
+- Wie wird die aktuell eingeloggte Rolle gespeichert? Reicht es die Frontend Buttons auszublenden?
+- Login Implementation ok wenn die Funktion im aktuellen Sprint noch nicht weiter benötigt wird?
+- Invoicesearch damit auch anonyme Invoices für den Umtausch genutzt werden können, oder reicht Umtausch über Customerprofile?
+- Müssen steuern bei der Rechnung extra aufgelistet werden?
 - Feedback Returnscreen
 
 
