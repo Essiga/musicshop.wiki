@@ -1,4 +1,8 @@
 ### Offene Fragen
+Braucht es einen Nachweis für Umtausch, neue Rechnung garantieren? Oder einfach nur stock erhöhen?\
+Müssen Benutzer in der Applikationsdatenbank abgespeichert werden? Oder genügt ldap?
+Email Adresse Stadelwieser für DevOps?
+
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
