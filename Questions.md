@@ -5,7 +5,8 @@ Email Adresse Stadelwieser für DevOps?\
 Wie wird die aktuelle eingeloggte Rolle gespeichert? Reicht es die Frontend Buttons auszublenden?\
 Login implementation ok wenn die funktion im aktuellen Sprint noch nicht weiter benötigt wird?\
 Invoicesearch damit auch anonyme Invoices für den Umtausch genutzt werden können, oder reicht Umtausch über Customerprofile?\
-Müssen steuern bei der Rechnung extra aufgelistet werden?
+Müssen steuern bei der Rechnung extra aufgelistet werden?\
+Feedback Returnscreen
 
 
 ### Beantwortete Fragen 
