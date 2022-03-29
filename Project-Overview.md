@@ -14,6 +14,3 @@
 # DOD & DOR
 ![image](https://user-images.githubusercontent.com/50778781/158575017-1664b16c-476b-487c-8a15-115a83160a19.png)
 
-# test
-<img width="439" alt="test" src="https://user-images.githubusercontent.com/84399387/160614622-b7fa0321-688b-409b-8a39-efb6745f8681.png">
-
