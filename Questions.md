@@ -2,6 +2,7 @@
 Braucht es einen Nachweis für Umtausch, neue Rechnung garantieren? Oder einfach nur stock erhöhen?\
 Müssen Benutzer in der Applikationsdatenbank abgespeichert werden? Oder genügt ldap?
 Email Adresse Stadelwieser für DevOps?
+Wie wird die aktuelle eingeloggte Rolle gespeichert?
 
 
 ### Beantwortete Fragen 
