@@ -1,12 +1,4 @@
 ### Offene Fragen
-- Braucht es einen Nachweis für Umtausch? (neue Rechnung) Oder einfach nur stock erhöhen?
-- Soll ein Umtausch auch über die Invoicesearch möglich sein (damit auch anonyme Invoices für den Umtausch genutzt werden können)? Oder reicht ein Umtausch über das Customerprofile?
-- Müssen steuern bei der Rechnung extra aufgelistet werden?
-- Müssen Benutzer in der Applikationsdatenbank abgespeichert werden? Oder genügt ldap?
-- Wie wird die aktuell eingeloggte Rolle gespeichert? Reicht es die Frontend Buttons auszublenden?
-- Login Implementation ok wenn die Funktion im aktuellen Sprint noch nicht weiter benötigt wird?
-- Email Adresse Stadelwieser für DevOps?
-
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
@@ -51,4 +43,22 @@ Beim drücken auf den Buy Button muss nochmals überprüft werden ob die im Shop
 In dem Moment wenn auf Buy gedrückt wurde.
 
 **Soll bei der Product-Overview berücksichtigt werden, ob die quantity höher sein darf als wie der Lagerbestand?**\
+Ja.
+
+**Braucht es einen Nachweis für Umtausch? (neue Rechnung) Oder einfach nur stock erhöhen?**\
+Nein nicht direkt, bei der Rechnung vermerken wieviele und welche Artikel zurückgegeben wurden.
+
+**Soll ein Umtausch auch über die Invoicesearch möglich sein (damit auch anonyme Invoices für den Umtausch genutzt werden können)? Oder reicht ein Umtausch über das Customerprofile?**\
+Umtausch über Invoicesearch universell anwendbar, besser wie über Transaktionshistorie von Kunden.
+
+**Müssen steuern bei der Rechnung extra aufgelistet werden?**\
+Nein, Preise sind inkl. Steuern
+
+**Müssen Benutzer in der Applikationsdatenbank abgespeichert werden? Oder genügt ldap?**\
+Wenn die Rollen in ldap abgespeichert werden müssen diese nicht nochmals in der Applikation abgespeichert werden.
+
+**Wie wird die aktuell eingeloggte Rolle gespeichert? Reicht es die Frontend Buttons auszublenden?**\
+Nur Buttons ausblenden reicht nicht, Login wird über eine SessionFacade realisiert welche nach erfolgreichem einloggen erstellt wird.
+
+**Login Implementation ok wenn die Funktion im aktuellen Sprint noch nicht weiter benötigt wird?**\
 Ja.
