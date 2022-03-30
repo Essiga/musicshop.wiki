@@ -1,6 +1,6 @@
 ### Offene Fragen
-Wo wird Invoicenumber generiert, bzw. wo wird die Laufnummer abgespeichert?
-Brauchen wir Rollen Management im Backend? Wenn ja, wie genau umsetzen?
+**Wo wird Invoicenumber generiert, bzw. wo wird die Laufnummer abgespeichert?**\
+**Brauchen wir Rollen Management im Backend? Wenn ja, wie genau umsetzen?**\
 
 ### Beantwortete Fragen 
 **Kundendatenbank Zugriff mittels JPA oder nur mit JDBC?**\
