@@ -49,7 +49,7 @@ Ja.
 Nein nicht direkt, bei der Rechnung vermerken wieviele und welche Artikel zurückgegeben wurden.
 
 **Soll ein Umtausch auch über die Invoicesearch möglich sein (damit auch anonyme Invoices für den Umtausch genutzt werden können)? Oder reicht ein Umtausch über das Customerprofile?**\
-Umtausch über Invoicesearch universell anwendbar, besser wie über Transaktionshistorie von Kunden.
+Umtausch über Invoicesearch universell anwendbar, besser wie über Transaktionshistorie von Kunden. Dabei muss auf der Invoice vermerkt werden was zurückgegeben wurde.
 
 **Müssen steuern bei der Rechnung extra aufgelistet werden?**\
 Nein, Preise sind inkl. Steuern
