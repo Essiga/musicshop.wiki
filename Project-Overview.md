@@ -17,3 +17,6 @@
 # Session Facade Overview
 ![session_facade_overview drawio](https://user-images.githubusercontent.com/84399387/161089437-f24123b1-11be-4ae6-8363-5f127e3b92ec.png)
 
+# Session Facade Overview v2
+![session_facade_v2 drawio](https://user-images.githubusercontent.com/84399387/161115997-0fb81e23-0808-4639-aa28-80fa0b506c22.png)
+
