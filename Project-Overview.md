@@ -14,3 +14,6 @@
 # DOD & DOR
 ![image](https://user-images.githubusercontent.com/50778781/158575017-1664b16c-476b-487c-8a15-115a83160a19.png)
 
+# Session Facade Overview
+![session_facade_overview drawio](https://user-images.githubusercontent.com/84399387/161089437-f24123b1-11be-4ae6-8363-5f127e3b92ec.png)
+
